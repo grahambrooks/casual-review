@@ -1,0 +1,43 @@
+.github/workflows/ci.yml
+  s_3e811c47a83df0::t_24408d76880b70 89
+.github/workflows/release-extras.yml
+  s_3e811c47a83df0::t_62faa8fd9bdd04 34
+Cargo.lock
+  s_3e811c47a83df0::t_31032c6b4a76c0 117,119,150,152,180,182,202,204,214,216,461,463,518,520,529,531,629,631
+Cargo.toml
+  s_3e811c47a83df0::t_256cb7fa595947 5
+extensions/jetbrains/build.gradle.kts
+  s_3e811c47a83df0::t_eb1f460ff705ef 4,54
+extensions/jetbrains/gradle/wrapper/gradle-wrapper.properties
+  s_3e811c47a83df0::t_f59515d7c1c5b5 3
+extensions/jetbrains/gradlew
+  s_3e811c47a83df0::t_f4019fab6b7771 23,32
+extensions/jetbrains/gradlew.bat
+  s_3e811c47a83df0::t_3fc70817623991 22,29-55,75-79,82,90-94,97,104,107,109
+extensions/vscode/package-lock.json
+  s_3e811c47a83df0::t_be2483fb12c8da 12,14,21-23,27,413-415
+extensions/vscode/package.json
+  s_3e811c47a83df0::t_cdb7e7ed67fb20 154,156
+extensions/zed/Cargo.toml
+  s_3e811c47a83df0::t_79b01bd69dfc7d 4
+extensions/zed/src/lib.rs
+  s_3e811c47a83df0::t_3f72055b54fdbb 23,40-43
+rust-toolchain.toml
+  s_3e811c47a83df0::t_ee8e6e98447017 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "36d505e3dec6f78ff51b64fb55f4d70f90ce9688",
+  "prompts": {},
+  "sessions": {
+    "s_3e811c47a83df0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_3e811c47a83df0",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
