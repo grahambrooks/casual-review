@@ -2,7 +2,7 @@
 name = "casual-review"
 version = "2026.12.3"
 edition = "2024"
-rust-version = "1.100.1"
+rust-version = "1.101.0"
 description = "Store code-review comments and conversations inside your git repository"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/grahambrooks/casual-review"
